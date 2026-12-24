@@ -2,8 +2,8 @@
 
 
 > [!NOTE]
-> **📌 仓库状态** · 🟢 活跃 · `Python` · 最近推送 2026-12-10 · 46 次提交 · **千界花园 J1 系**
-> 🏠 [账户主页](https://github.com/yimeng2026) ｜ 🗂 [全目录 garden-index](https://github.com/yimeng2026/garden-index) ｜ 📜 [运营登记 garden-registry](https://github.com/yimeng2026/garden-registry)
+> **📌 仓库状态** · 🟢 活跃 · `Python` · 最近推送 2026-12-25 · 提交历史见 [commits](https://github.com/YIMENGLAOSHI/garden-medfalsify/commits/main) · **千界花园 J1 系**
+> 🏠 [账户主页](https://github.com/YIMENGLAOSHI) ｜ 🗂 [全目录 garden-index](https://github.com/YIMENGLAOSHI/garden-index) ｜ 📜 [运营登记 garden-registry](https://github.com/YIMENGLAOSHI/garden-registry)
 
 AI 提议「干预 X 改善结局 Y」的临床/机制主张，必须与**匹配文献零模型**对照：同一结局词、同一研究类型过滤、干预词替换为预注册词表中的同类非提议干预。本仓只产出检索构造器与协议；实际检索外协执行，判定五态入台账。
 
@@ -45,7 +45,7 @@ python3 tools/pubmed_query.py --selftest
 
 | 项目 | 关系 |
 |---|---|
-| [garden-null-registry](https://github.com/yimeng2026/garden-null-registry) | null 结果输出 |
-| [garden-baserate](https://github.com/yimeng2026/garden-baserate) | 基率披露强制 |
+| [garden-null-registry](https://github.com/YIMENGLAOSHI/garden-null-registry) | null 结果输出 |
+| [garden-baserate](https://github.com/YIMENGLAOSHI/garden-baserate) | 基率披露强制 |
 
-**完整目录**：[garden-index](https://github.com/yimeng2026/garden-index)
+**完整目录**：[garden-index](https://github.com/YIMENGLAOSHI/garden-index)
